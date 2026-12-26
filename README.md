@@ -13,7 +13,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 - **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
 - **Where we serve:** Online, serving clients anywhere.
 - **Why customers will choose us:** Affordable pricing while maintaining quality.
-- **Current stage and next milestone:** Contacted more than 200 small businesses and waiting for replies.
+- **Current stage and next milestone:** Contacted more than 200 small businesses and waiting for replies; 250 outreach email drafts with recipient addresses are ready to send.
 
 ## Problem and opportunity
 
@@ -41,7 +41,9 @@ Start with fixed prices per project. The initial video price assumption is **€
 
 **Initial client acquisition:** Directly contact businesses that may need video ads or photography.
 
-**Outreach progress:** Contacted more than 200 small businesses; waiting for replies.
+**Outreach progress:** Contacted more than 200 small businesses and waiting for replies. Another 250 outreach email drafts, each with a recipient address, are ready to send.
+
+Before sending outreach, confirm the applicable email-marketing rules and include clear sender identification and an opt-out method.
 
 Describe the sales process and the first low-cost experiments to test demand.
 

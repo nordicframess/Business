@@ -21,7 +21,7 @@ Describe the customer problem, how often it occurs, and what evidence shows it i
 
 ## Product or service
 
-The initial offer is creating AI-assisted videos using reference photos from client businesses. Website management and YouTube monetization may be added as the business grows.
+The initial offer is creating AI-assisted videos using reference photos from client businesses. Videos will be designed primarily for Instagram/Facebook Reels, but clients can choose the platform. Website management and YouTube monetization may be added as the business grows.
 
 ## Target customers and market
 
@@ -33,7 +33,7 @@ The initial offer is creating AI-assisted videos using reference photos from cli
 
 ## Business model
 
-Start with a fixed price per project. The initial price assumption is **€99 per video**, approximately **15–20 seconds** long, created with AI using the client's business reference photos. Revisions, delivery format, and photography pricing are still to be determined.
+Start with a fixed price per project. The initial price assumption is **€99 per video**, approximately **15–20 seconds** long, created with AI using the client's business reference photos. Revisions and photography pricing are still to be determined.
 
 ## Marketing and sales
 

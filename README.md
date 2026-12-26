@@ -9,7 +9,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 ## Executive summary
 
 - **Business name:**
-- **What we offer:** Start with video ads and photography. Planned additional services include website management and YouTube monetization.
+- **What we offer:** Start with AI-assisted video ads and photography. Planned additional services include website management and YouTube monetization.
 - **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
 - **Where we serve:** Online, serving clients anywhere.
 - **Why customers will choose us:**
@@ -21,7 +21,7 @@ Describe the customer problem, how often it occurs, and what evidence shows it i
 
 ## Product or service
 
-The initial offer is creating video ads and photos for client businesses. Website management and YouTube monetization may be added as the business grows.
+The initial offer is creating AI-assisted videos using reference photos from client businesses. Website management and YouTube monetization may be added as the business grows.
 
 ## Target customers and market
 
@@ -33,7 +33,7 @@ The initial offer is creating video ads and photos for client businesses. Websit
 
 ## Business model
 
-Start with a fixed price per project. The initial price assumption is **€99 per video**; photography pricing is still to be determined.
+Start with a fixed price per project. The initial price assumption is **€99 per video**, created with AI using the client's business reference photos. Video length, revisions, delivery format, and photography pricing are still to be determined.
 
 ## Marketing and sales
 

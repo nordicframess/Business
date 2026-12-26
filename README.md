@@ -11,6 +11,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 - **Business name:**
 - **What we offer:** Marketing services, including video ads, photography, website management, and YouTube monetization.
 - **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
+- **Where we serve:** Online, serving clients anywhere.
 - **Why customers will choose us:**
 - **Current stage and next milestone:**
 

@@ -39,7 +39,9 @@ Start with fixed prices per project. The initial video price assumption is **€
 
 **Marketing owner:** I run marketing, including creating video ads and photos, managing the website, and developing YouTube monetization.
 
-Describe how potential clients will discover the business, the sales process, and the first low-cost experiments to test demand.
+**Initial client acquisition:** Directly contact businesses that may need video ads or photography.
+
+Describe the sales process and the first low-cost experiments to test demand.
 
 ## Operations
 

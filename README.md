@@ -36,7 +36,9 @@ Explain how the business will earn revenue, including pricing assumptions, expec
 
 ## Marketing and sales
 
-Describe how potential customers will discover the offer, the sales process, and the first low-cost experiments to test demand.
+**Marketing owner:** I run marketing, including creating video ads and photos, managing the website, and developing YouTube monetization.
+
+Describe the target audience, how they will discover the business, the sales process, and the first low-cost experiments to test demand.
 
 ## Operations
 

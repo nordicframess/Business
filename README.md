@@ -1,0 +1,67 @@
+# Business Plan
+
+A working plan for the business. Replace the prompts below with researched, current information; mark estimates clearly and update the review date whenever the plan changes.
+
+**Status:** Draft  
+**Owner:** nordicframess  
+**Last reviewed:** 2026-12-26
+
+## Executive summary
+
+- **Business name:**
+- **What we offer:**
+- **Who we serve:**
+- **Why customers will choose us:**
+- **Current stage and next milestone:**
+
+## Problem and opportunity
+
+Describe the customer problem, how often it occurs, and what evidence shows it is worth solving.
+
+## Product or service
+
+Describe the initial offer, its key benefits, and what is deliberately out of scope for the first version.
+
+## Target customers and market
+
+- **Primary customer segment:**
+- **Customer needs and buying behavior:**
+- **Market size and sources:**
+- **Alternatives and competitors:**
+- **Our differentiation:**
+
+## Business model
+
+Explain how the business will earn revenue, including pricing assumptions, expected costs per sale, and any recurring revenue.
+
+## Marketing and sales
+
+Describe how potential customers will discover the offer, the sales process, and the first low-cost experiments to test demand.
+
+## Operations
+
+List the people, tools, suppliers, facilities, and legal or regulatory requirements needed to deliver the offer.
+
+## Milestones and measures
+
+| Milestone | Target date | Measure of success | Status |
+| --- | --- | --- | --- |
+| Validate the customer problem | | | Not started |
+| Test demand with potential customers | | | Not started |
+| Launch the first offer | | | Not started |
+
+## Financial assumptions
+
+Record startup costs, monthly operating costs, pricing, sales-volume assumptions, cash runway, and the point at which the business could break even. Link to supporting estimates or sources as they are created.
+
+## Risks and open questions
+
+| Risk or question | Evidence / impact | Next action |
+| --- | --- | --- |
+| | | |
+
+## Immediate next steps
+
+1. Define the business idea and target customer.
+2. Talk to potential customers and record what you learn.
+3. Replace assumptions with evidence and set measurable milestones.

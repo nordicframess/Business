@@ -33,7 +33,7 @@ The initial services are creating AI-assisted videos using reference photos from
 
 ## Business model
 
-Start with fixed prices per project. The initial video price assumption is **€99 per video**, approximately **15–20 seconds** long, created with AI using the client's business reference photos and including one revision. Photography pricing and scope are still to be determined.
+Start with fixed prices per project. The initial video price assumption is **€99 per video**, approximately **15–20 seconds** long, created with AI using the client's business reference photos and including one revision. Photography will be priced per photo or as a photo package; exact rates and package contents are still to be determined.
 
 ## Marketing and sales
 

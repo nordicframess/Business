@@ -12,7 +12,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 - **What we offer:** AI-assisted video ads and photography. Planned additional services include website management and YouTube monetization.
 - **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
 - **Where we serve:** Online, serving clients anywhere.
-- **Why customers will choose us:**
+- **Why customers will choose us:** Affordable pricing while maintaining quality.
 - **Current stage and next milestone:**
 
 ## Problem and opportunity
@@ -29,7 +29,7 @@ The initial services are creating AI-assisted videos using reference photos from
 - **Customer needs and buying behavior:**
 - **Market size and sources:**
 - **Alternatives and competitors:**
-- **Our differentiation:**
+- **Our differentiation:** Affordable pricing while maintaining quality.
 
 ## Business model
 

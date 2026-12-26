@@ -13,7 +13,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 - **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
 - **Where we serve:** Online, serving clients anywhere.
 - **Why customers will choose us:** Affordable pricing while maintaining quality.
-- **Current stage and next milestone:**
+- **Current stage and next milestone:** Contacted more than 200 small businesses and waiting for replies.
 
 ## Problem and opportunity
 
@@ -40,6 +40,8 @@ Start with fixed prices per project. The initial video price assumption is **€
 **Marketing owner:** I run marketing, including creating video ads and photos, managing the website, and developing YouTube monetization.
 
 **Initial client acquisition:** Directly contact businesses that may need video ads or photography.
+
+**Outreach progress:** Contacted more than 200 small businesses; waiting for replies.
 
 Describe the sales process and the first low-cost experiments to test demand.
 

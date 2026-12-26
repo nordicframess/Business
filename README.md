@@ -4,6 +4,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 
 **Status:** Draft  
 **Owner:** nordicframess  
+**Business base:** Finland  
 **Last reviewed:** 2026-12-26
 
 ## Executive summary
@@ -43,13 +44,13 @@ Start with fixed prices per project. The initial video price assumption is **€
 
 **Outreach progress:** Contacted more than 200 small businesses and waiting for replies. Another 250 outreach email drafts, each with a recipient address, are ready to send.
 
-Before sending outreach, confirm the applicable email-marketing rules and include clear sender identification and an opt-out method.
+Before sending outreach, confirm applicable email-marketing requirements in Finland and in each recipient's country; include clear sender identification and an opt-out method.
 
 Describe the sales process and the first low-cost experiments to test demand.
 
 ## Operations
 
-List the people, tools, suppliers, facilities, and legal or regulatory requirements needed to deliver the offer.
+List the people, tools, suppliers, facilities, and legal or regulatory requirements needed to deliver the offer in Finland and the markets served.
 
 ## Milestones and measures
 

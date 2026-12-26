@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple, private-in-your-browser campaign planner for small businesses.">
+  <title>Small Business Campaign Planner</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #18302b; background: #f4f7f5; }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; max-width: 1100px; padding: 2rem 1rem 4rem; }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin-bottom: .4rem; }
+    .intro, .privacy { color: #4a625b; }
+    .panel { margin: 1.5rem 0; padding: 1.25rem; border: 1px solid #d7e2dc; border-radius: 12px; background: white; }
+    form { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+    label { display: grid; gap: .35rem; font-weight: 600; }
+    input, select, textarea, button { font: inherit; }
+    input, select, textarea { width: 100%; padding: .65rem; border: 1px solid #aabbb2; border-radius: 6px; background: white; color: inherit; }
+    textarea { min-height: 5rem; resize: vertical; }
+    .wide { grid-column: 1 / -1; }
+    .actions, .row-actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+    button { padding: .6rem .9rem; border: 0; border-radius: 6px; background: #176b52; color: white; cursor: pointer; font-weight: 650; }
+    button.secondary { background: #e5efea; color: #18302b; }
+    button.danger { background: #9d332e; }
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #efb44a; outline-offset: 2px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; background: white; }
+    th, td { padding: .75rem; border-bottom: 1px solid #d7e2dc; text-align: left; vertical-align: top; }
+    th { white-space: nowrap; }
+    td.notes { min-width: 180px; white-space: pre-wrap; }
+    .empty { padding: 1.5rem; text-align: center; color: #4a625b; }
+    #message { min-height: 1.5rem; color: #8a2a23; }
+    .privacy { font-size: .9rem; }
+    @media (max-width: 600px) { body { padding: 1.25rem .75rem 3rem; } .panel { padding: .9rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Small Business Campaign Planner</h1>
+    <p class="intro">Plan and track marketing campaigns in one simple place.</p>
+  </header>
+
+  <section class="panel" aria-labelledby="form-title">
+    <h2 id="form-title">Add a campaign</h2>
+    <form id="campaign-form">
+      <input id="campaign-id" type="hidden">
+      <label>Client or business
+        <input id="client" maxlength="100" required autocomplete="organization">
+      </label>
+      <label>Campaign name
+        <input id="name" maxlength="120" required>
+      </label>
+      <label>Channel
+        <select id="channel" required>
+          <option value="Instagram/Facebook">Instagram/Facebook</option>
+          <option value="TikTok">TikTok</option>
+          <option value="YouTube">YouTube</option>
+          <option value="Website">Website</option>
+          <option value="Email">Email</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <label>Due date
+        <input id="due-date" type="date">
+      </label>
+      <label>Status
+        <select id="status" required>
+          <option>Idea</option>
+          <option>Planned</option>
+          <option>In progress</option>
+          <option>Published</option>
+          <option>Paused</option>
+        </select>
+      </label>
+      <label class="wide">Goal or notes
+        <textarea id="notes" maxlength="1000" placeholder="What should this campaign achieve?"></textarea>
+      </label>
+      <div class="actions wide">
+        <button id="save-button" type="submit">Save campaign</button>
+        <button id="cancel-button" class="secondary" type="button" hidden>Cancel edit</button>
+      </div>
+    </form>
+    <p id="message" role="status" aria-live="polite"></p>
+  </section>
+
+  <section aria-labelledby="list-title">
+    <div class="actions">
+      <h2 id="list-title">Your campaigns</h2>
+      <button id="export-button" class="secondary" type="button">Export CSV</button>
+    </div>
+    <div id="campaign-list" class="panel table-wrap"></div>
+  </section>
+  <p class="privacy">Campaigns are saved only in this browser on this device. There is no account, sync, backup, or data upload. Avoid storing confidential client details.</p>
+
+  <script>
+    (() => {
+      'use strict';
+      const storageKey = 'small-business-campaign-planner:v1';
+      const form = document.querySelector('#campaign-form');
+      const list = document.querySelector('#campaign-list');
+      const message = document.querySelector('#message');
+      const fields = ['client', 'name', 'channel', 'due-date', 'status', 'notes'];
+      let campaigns = [];
+      let storageAvailable = true;
+
+      function announce(text, isError = false) {
+        message.textContent = text;
+        message.style.color = isError ? '#8a2a23' : '#176b52';
+      }
+
+      function loadCampaigns() {
+        try {
+          const saved = localStorage.getItem(storageKey);
+          const parsed = saved ? JSON.parse(saved) : [];
+          if (!Array.isArray(parsed)) throw new Error('Saved campaign data has an invalid format.');
+          campaigns = parsed;
+        } catch (error) {
+          storageAvailable = false;
+          campaigns = [];
+          announce('Could not load saved campaigns: ' + error.message, true);
+        }
+      }
+
+      function saveCampaigns() {
+        try {
+          localStorage.setItem(storageKey, JSON.stringify(campaigns));
+          storageAvailable = true;
+          return true;
+        } catch (error) {
+          storageAvailable = false;
+          announce('Could not save campaigns in this browser: ' + error.message, true);
+          return false;
+        }
+      }
+
+      function escapeHtml(value) {
+        return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
+      }
+
+      function render() {
+        if (!campaigns.length) {
+          list.innerHTML = '<p class="empty">No campaigns yet. Add one using the form above.</p>';
+          return;
+        }
+        const rows = campaigns.map(campaign => `
+          <tr>
+            <td>${escapeHtml(campaign.client)}</td>
+            <td>${escapeHtml(campaign.name)}</td>
+            <td>${escapeHtml(campaign.channel)}</td>
+            <td>${escapeHtml(campaign.dueDate || '—')}</td>
+            <td>${escapeHtml(campaign.status)}</td>
+            <td class="notes">${escapeHtml(campaign.notes || '')}</td>
+            <td><div class="row-actions">
+              <button class="secondary" type="button" data-edit="${escapeHtml(campaign.id)}">Edit</button>
+              <button class="danger" type="button" data-delete="${escapeHtml(campaign.id)}">Delete</button>
+            </div></td>
+          </tr>`).join('');
+        list.innerHTML = `<table><thead><tr><th>Client</th><th>Campaign</th><th>Channel</th><th>Due</th><th>Status</th><th>Goal / notes</th><th>Actions</th></tr></thead><tbody>${rows}</tbody></table>`;
+      }
+
+      function resetForm() {
+        form.reset();
+        document.querySelector('#campaign-id').value = '';
+        document.querySelector('#form-title').textContent = 'Add a campaign';
+        document.querySelector('#save-button').textContent = 'Save campaign';
+        document.querySelector('#cancel-button').hidden = true;
+      }
+
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (!storageAvailable && !saveCampaigns()) return;
+        const idField = document.querySelector('#campaign-id');
+        const id = idField.value || (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random());
+        const campaign = {
+          id,
+          client: document.querySelector('#client').value.trim(),
+          name: document.querySelector('#name').value.trim(),
+          channel: document.querySelector('#channel').value,
+          dueDate: document.querySelector('#due-date').value,
+          status: document.querySelector('#status').value,
+          notes: document.querySelector('#notes').value.trim()
+        };
+        if (!campaign.client || !campaign.name) {
+          announce('Enter a client/business and campaign name.', true);
+          return;
+        }
+        const existing = campaigns.findIndex(item => item.id === id);
+        if (existing >= 0) campaigns[existing] = campaign;
+        else campaigns.unshift(campaign);
+        if (!saveCampaigns()) return;
+        resetForm();
+        render();
+        announce(existing >= 0 ? 'Campaign updated.' : 'Campaign saved.');
+      });
+
+      list.addEventListener('click', event => {
+        const button = event.target.closest('button');
+        if (!button) return;
+        if (button.dataset.edit) {
+          const campaign = campaigns.find(item => item.id === button.dataset.edit);
+          if (!campaign) return;
+          document.querySelector('#campaign-id').value = campaign.id;
+          document.querySelector('#client').value = campaign.client;
+          document.querySelector('#name').value = campaign.name;
+          document.querySelector('#channel').value = campaign.channel;
+          document.querySelector('#due-date').value = campaign.dueDate;
+          document.querySelector('#status').value = campaign.status;
+          document.querySelector('#notes').value = campaign.notes;
+          document.querySelector('#form-title').textContent = 'Edit campaign';
+          document.querySelector('#save-button').textContent = 'Update campaign';
+          document.querySelector('#cancel-button').hidden = false;
+          document.querySelector('#client').focus();
+        }
+        if (button.dataset.delete) {
+          campaigns = campaigns.filter(item => item.id !== button.dataset.delete);
+          if (saveCampaigns()) {
+            render();
+            announce('Campaign deleted.');
+          }
+        }
+      });
+
+      document.querySelector('#cancel-button').addEventListener('click', resetForm);
+      document.querySelector('#export-button').addEventListener('click', () => {
+        const columns = ['client', 'name', 'channel', 'dueDate', 'status', 'notes'];
+        const quote = value => '"' + String(value ?? '').replace(/"/g, '""') + '"';
+        const csv = [columns.join(','), ...campaigns.map(campaign => columns.map(key => quote(campaign[key])).join(','))].join('\r\n');
+        const blob = new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const anchor = document.createElement('a');
+        anchor.href = url;
+        anchor.download = 'campaigns.csv';
+        anchor.click();
+        URL.revokeObjectURL(url);
+        announce('CSV exported.');
+      });
+
+      loadCampaigns();
+      render();
+    })();
+  </script>
+</body>
+</html>

@@ -12,7 +12,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 - **Business name:** NordicFramess
 - **What we offer:** AI-assisted video ads and photography. Planned additional services include website management and YouTube monetization.
 - **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
-- **Where we serve:** Online, serving clients anywhere.
+- **Where we serve:** Online, serving clients anywhere; initial outreach is focused mainly on Finland.
 - **Why customers will choose us:** Affordable pricing while maintaining quality.
 - **Current stage and next milestone:** Contacted more than 200 small businesses and waiting for replies; 250 outreach email drafts with recipient addresses are ready to send.
 
@@ -26,7 +26,7 @@ The initial services are creating AI-assisted videos using reference photos from
 
 ## Target customers and market
 
-- **Primary customer segment:** Businesses that want marketing support; gyms and cafes are examples.
+- **Primary customer segment:** Businesses that want marketing support; gyms and cafes are examples. Initial outreach focuses mainly on businesses in Finland.
 - **Customer needs and buying behavior:**
 - **Market size and sources:**
 - **Alternatives and competitors:**
@@ -42,7 +42,7 @@ Start with fixed prices per project. The initial video price assumption is **€
 
 **Initial client acquisition:** Directly contact businesses that may need video ads or photography.
 
-**Outreach progress:** Contacted more than 200 small businesses and waiting for replies. Another 250 outreach email drafts, each with a recipient address, are ready to send.
+**Outreach progress:** Contacted more than 200 small businesses and waiting for replies. Another 250 outreach email drafts, each with a recipient address, are ready to send; outreach is mainly focused on Finland.
 
 Before sending outreach, confirm applicable email-marketing requirements in Finland and in each recipient's country; include clear sender identification and an opt-out method.
 

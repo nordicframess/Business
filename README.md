@@ -33,7 +33,7 @@ The initial offer is creating video ads and photos for client businesses. Websit
 
 ## Business model
 
-Start with a fixed price per project for video ads and photo work. Exact rates are still to be determined.
+Start with a fixed price per project. The initial price assumption is **€99 per video**; photography pricing is still to be determined.
 
 ## Marketing and sales
 

@@ -9,8 +9,8 @@ A working plan for the business. Replace the prompts below with researched, curr
 ## Executive summary
 
 - **Business name:**
-- **What we offer:**
-- **Who we serve:**
+- **What we offer:** Marketing services, including video ads, photography, website management, and YouTube monetization.
+- **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
 - **Why customers will choose us:**
 - **Current stage and next milestone:**
 
@@ -24,7 +24,7 @@ Describe the initial offer, its key benefits, and what is deliberately out of sc
 
 ## Target customers and market
 
-- **Primary customer segment:**
+- **Primary customer segment:** Businesses that want marketing support; gyms and cafes are examples.
 - **Customer needs and buying behavior:**
 - **Market size and sources:**
 - **Alternatives and competitors:**
@@ -38,7 +38,7 @@ Explain how the business will earn revenue, including pricing assumptions, expec
 
 **Marketing owner:** I run marketing, including creating video ads and photos, managing the website, and developing YouTube monetization.
 
-Describe the target audience, how they will discover the business, the sales process, and the first low-cost experiments to test demand.
+Describe how potential clients will discover the business, the sales process, and the first low-cost experiments to test demand.
 
 ## Operations
 

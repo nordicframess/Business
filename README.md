@@ -33,7 +33,7 @@ The initial offer is creating video ads and photos for client businesses. Websit
 
 ## Business model
 
-Explain how the business will earn revenue, including pricing assumptions, expected costs per sale, and any recurring revenue.
+Start with a fixed price per project for video ads and photo work. Exact rates are still to be determined.
 
 ## Marketing and sales
 

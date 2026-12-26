@@ -48,6 +48,14 @@ Before sending outreach, confirm applicable email-marketing requirements in Finl
 
 Describe the sales process and the first low-cost experiments to test demand.
 
+## AI tool subscription request
+
+NordicFramess is applying for a six-month Claude Max subscription offer to support its early-stage marketing work. At the applicant's stated regular price of about **€200 per month**, six months represents up to **€1,200** in subscription value; confirm the offer terms and currency/pricing before submitting.
+
+The subscription would support work around the existing services: developing concepts and scripts for short video ads, adapting copy and creative briefs to each client's business and chosen platform, drafting website and marketing copy, and organizing client outreach and feedback. It would be a planning and writing aid, not a replacement for the separate tools used to generate or edit video and photography.
+
+The business would evaluate whether the tool is useful by tracking time spent preparing client-ready concepts and copy, completed sample creatives, client responses and conversions from outreach, and any paid work won. These are proposed measures, not claimed results. The application should accurately describe the business as new and distinguish work completed from goals that are still unproven.
+
 ## Operations
 
 List the people, tools, suppliers, facilities, and legal or regulatory requirements needed to deliver the offer in Finland and the markets served.

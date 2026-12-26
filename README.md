@@ -50,7 +50,7 @@ Describe the sales process and the first low-cost experiments to test demand.
 
 ## Open-source project: Small Business Campaign Planner
 
-A new, dependency-free browser tool for small businesses to organize marketing campaigns by client, channel, goal, due date, and status. It saves campaign data in the user's browser and can export a CSV. See [`campaign-planner/`](campaign-planner/) for the app and instructions.
+A new, MIT-licensed, dependency-free browser tool for small businesses to organize marketing campaigns by client, channel, goal, due date, and status. It saves campaign data in the user's browser and can export a CSV. See [`campaign-planner/`](campaign-planner/) for the app and instructions.
 
 This project has just been created. No external users, downloads, contributors, dependent projects, or other adoption metrics are claimed. Its reach and impact will be recorded as they are actually earned.
 

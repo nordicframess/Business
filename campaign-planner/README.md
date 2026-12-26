@@ -26,4 +26,4 @@ Open an issue to report a bug or suggest an improvement. For code changes, submi
 
 ## License
 
-No license has been selected yet. Until a license is added, normal copyright applies; reuse and redistribution are not granted by this repository alone.
+This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.

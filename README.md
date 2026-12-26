@@ -9,7 +9,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 ## Executive summary
 
 - **Business name:**
-- **What we offer:** Start with AI-assisted video ads and photography. Planned additional services include website management and YouTube monetization.
+- **What we offer:** AI-assisted video ads and photography. Planned additional services include website management and YouTube monetization.
 - **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
 - **Where we serve:** Online, serving clients anywhere.
 - **Why customers will choose us:**
@@ -21,7 +21,7 @@ Describe the customer problem, how often it occurs, and what evidence shows it i
 
 ## Product or service
 
-The initial offer is creating AI-assisted videos using reference photos from client businesses. Videos will be designed primarily for Instagram/Facebook Reels, but clients can choose the platform. Website management and YouTube monetization may be added as the business grows.
+The initial services are creating AI-assisted videos using reference photos from client businesses and providing photography as a separate service. Videos will be designed primarily for Instagram/Facebook Reels, but clients can choose the platform. Website management and YouTube monetization may be added as the business grows.
 
 ## Target customers and market
 
@@ -33,7 +33,7 @@ The initial offer is creating AI-assisted videos using reference photos from cli
 
 ## Business model
 
-Start with a fixed price per project. The initial price assumption is **€99 per video**, approximately **15–20 seconds** long, created with AI using the client's business reference photos and including one revision. Photography pricing is still to be determined.
+Start with fixed prices per project. The initial video price assumption is **€99 per video**, approximately **15–20 seconds** long, created with AI using the client's business reference photos and including one revision. Photography pricing and scope are still to be determined.
 
 ## Marketing and sales
 

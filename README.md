@@ -8,7 +8,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 
 ## Executive summary
 
-- **Business name:**
+- **Business name:** NordicFramess
 - **What we offer:** AI-assisted video ads and photography. Planned additional services include website management and YouTube monetization.
 - **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
 - **Where we serve:** Online, serving clients anywhere.

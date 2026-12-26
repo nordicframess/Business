@@ -9,7 +9,7 @@ A working plan for the business. Replace the prompts below with researched, curr
 ## Executive summary
 
 - **Business name:**
-- **What we offer:** Marketing services, including video ads, photography, website management, and YouTube monetization.
+- **What we offer:** Start with video ads and photography. Planned additional services include website management and YouTube monetization.
 - **Who we serve:** Businesses looking for marketing support, including gyms and cafes.
 - **Where we serve:** Online, serving clients anywhere.
 - **Why customers will choose us:**
@@ -21,7 +21,7 @@ Describe the customer problem, how often it occurs, and what evidence shows it i
 
 ## Product or service
 
-Describe the initial offer, its key benefits, and what is deliberately out of scope for the first version.
+The initial offer is creating video ads and photos for client businesses. Website management and YouTube monetization may be added as the business grows.
 
 ## Target customers and market
 
